@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    background: url('images/geladeira.png') no-repeat ;
+    background-size: cover;
+    color: #333;
+    padding: 20px;
+    
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.5em;
+}
+
+header button {
+    background-color: #4CAF50;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+header button:hover {
+    background-color: #45a049;
+}
+
+
+#mural-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 55px;
+    list-style: none;
+    margin-top: 250px;
+    margin-left: 270px;
+    margin-right: 170px;
+}
+
+
+.card {
+    width: 200px;
+    min-height: 150px;
+    padding: 15px;
+    padding-top: 30px;
+   
+    position: relative;
+    background-color: yellow;
+    box-shadow: -10px 20px 12px rgba(0,0,0,0.4);
+    transform: rotate(var(--rotacao));
+}
+
+
+.card img.imagem-ima {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: auto;
+    filter: drop-shadow(5px 5px 4px rgba(0, 0, 0, 0.5));
+}
+
+
+.card .autor {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.card .mensagem {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.card .data {
+    font-size: 12px;
+    color: #555;
+}
+
+#btn-adicionar {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 50%;
+   height: 44px;
+    cursor: pointer;
+}
+
+#form-container {
+    background: white;
+    padding: 1em;
+    border-style: none;
+    
+    margin: 1em auto;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+#form-container.oculto {
+    display: none;
+}
+
+#form-container input,
+#form-container textarea {
+    width: 100%;
+    margin-bottom: 0.5em;
+    padding: 0.5em;
+  
+}
+
+.form-botoes {
+    display: flex;
+    justify-content: space-between;
+ 
+}
+
+.botaoforms{
+    display: flex;
+    justify-content: space-between;
+    border-style: none;
+    
+    height: 25px;
+    border-radius: 3px;
+    background-color: #45a049;
+    gap: 10px;
+    color: white;
+    margin: 10px;
+    padding: 5px;
+
+}
+
